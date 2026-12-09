@@ -1,0 +1,1 @@
+{ "name": "hub-tarefas", "private": true, "version": "1.0.0", "description": "O meu gestor de tarefas", "engines": { "node": ">=20" } }
